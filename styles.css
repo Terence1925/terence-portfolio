@@ -220,13 +220,13 @@ html { scroll-behavior: smooth; }
   background: linear-gradient(120deg, rgba(139,92,246,0.55), rgba(34,211,238,0.55));
   -webkit-background-clip: text; background-clip: text; color: transparent;
   -webkit-text-stroke: 1px rgba(139,92,246,0.4);
-  opacity: 0.6;
+  opacity: 0.14;
   animation: marquee 34s linear infinite;
 }
 :root[data-theme="light"] .marquee-track {
   background: linear-gradient(120deg, rgba(139,92,246,0.45), rgba(34,211,238,0.45));
   -webkit-background-clip: text; background-clip: text;
-  -webkit-text-stroke: 1px rgba(139,92,246,0.3); opacity: 0.55;
+  -webkit-text-stroke: 1px rgba(139,92,246,0.3); opacity: 0.12;
 }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
@@ -742,6 +742,7 @@ html { scroll-behavior: smooth; }
   .nav-toggle { display: flex; }
   .skills-grid { grid-template-columns: 1fr; }
   .hero-actions .btn, .contact-actions .btn { width: 100%; }
+  .eyebrow { font-size: 0.68rem; letter-spacing: 0.04em; }
   .marquee-track { font-size: clamp(3rem, 18vw, 5rem); }
   .stack-tile { font-size: 0.78rem; padding: 11px 16px; }
 }
